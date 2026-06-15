@@ -1,0 +1,89 @@
+
+/* ===== Tambahan style untuk halaman Toko (Pelanggan) ===== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.product-card .icon {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+    color: #4a3328;
+}
+
+.product-card .harga {
+    color: #a9583a;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-card form {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card input[type=number] {
+    width: 60px;
+    padding: 6px;
+    text-align: center;
+}
+
+.cart-badge {
+    background-color: #c0392b;
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 8px;
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+.qty-form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.qty-form input[type=number] {
+    width: 60px;
+    padding: 6px;
+    text-align: center;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #8a7568;
+}
+
+.order-summary table {
+    margin-bottom: 10px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #e0a458, #a9583a);
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: #fff;
+}
